@@ -1,0 +1,20 @@
+Source: node-gyp-build
+Section: javascript
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-nodejs | pkg-js-tools
+Standards-Version: 4.7.0
+Homepage: https://github.com/prebuild/node-gyp-build
+Rules-Requires-Root: no
+
+Package: node-gyp-build
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends}
+Description: Build tool and runtime loader for prebuilt Node.js addons
+ node-gyp-build locates and loads prebuilt native addons at runtime, or
+ falls back to building them with node-gyp. It is a runtime dependency of
+ native Node.js modules such as the serialport bindings.

@@ -1,0 +1,5 @@
+node-gyp-build (4.8.4) unstable; urgency=medium
+
+  * Initial Debian packaging of node-gyp-build.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Tue, 09 Jun 2026 13:40:00 +0200

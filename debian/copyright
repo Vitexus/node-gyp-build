@@ -1,0 +1,15 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: node-gyp-build
+Source: https://github.com/prebuild/node-gyp-build
+
+Files: *
+Copyright: 2017-2024 Mathias Buus and contributors
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY
+ OF ANY KIND. See /usr/share/common-licenses for related licenses.
+
+Files: debian/*
+Copyright: 2026 Vítězslav Dvořák <info@vitexsoftware.cz>
+License: Expat
+ As above.
